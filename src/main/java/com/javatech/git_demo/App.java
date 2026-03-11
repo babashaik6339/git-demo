@@ -5,8 +5,7 @@ package com.javatech.git_demo;
  */
 public class App {
 	public void show(String data) {
-		System.out.println("I am pussing to git");
-		if(data=="Baba") {
+		if(data==Constant.Data_Av) {
 			System.out.println(data);
 		}
 		
